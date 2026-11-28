@@ -1,0 +1,24 @@
+{
+  "name": "kanban-dashbord",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DimaSavchuk/Kanban-dashbord.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DimaSavchuk/Kanban-dashbord/issues"
+  },
+  "homepage": "https://github.com/DimaSavchuk/Kanban-dashbord#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
